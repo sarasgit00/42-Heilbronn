@@ -1,0 +1,8 @@
+nb_drones: 2
+hub: hub 0 0 [color=green]
+hub: roof1 3 4 [color=red]
+start_hub: start 0 0 [color=blue]
+end_hub: end 10 10 [color=yellow]
+connection: start-hub
+connection: hub-roof1 [max_link_capacity=2] 
+connection: roof1-end
